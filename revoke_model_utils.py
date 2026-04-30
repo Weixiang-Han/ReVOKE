@@ -103,16 +103,29 @@ def resolve_peft_path(args, identifier: str = "") -> str:
                     return str(path).rstrip("/")
 
     suffix = f"_{identifier}" if identifier else ""
-    model_tag = resolve_hf_model_id(args).replace("/", "__")
+    model_id = resolve_hf_model_id(args)
+    safe_model_tag = model_id.replace("/", "__")
     dataset_tag = str(getattr(args, "dataset", "data"))[:5]
     batch_size = getattr(args, "batch_size", 4)
     epochs = getattr(args, "epochs", 2)
     image_resize = getattr(args, "image_resize", 224)
-    return os.path.join(
-        output_dir,
-        "model_caches",
-        f"{model_tag}{suffix}_{dataset_tag}_batch{batch_size}_epochs{epochs}_img_resize{image_resize}.pth",
-    )
+
+    filename = f"{model_id}{suffix}_{dataset_tag}_batch{batch_size}_epochs{epochs}_img_resize{image_resize}.pth"
+    legacy_path = os.path.join(output_dir, "model_caches", filename)
+
+    safe_filename = f"{safe_model_tag}{suffix}_{dataset_tag}_batch{batch_size}_epochs{epochs}_img_resize{image_resize}.pth"
+    safe_path = os.path.join(output_dir, "model_caches", safe_filename)
+
+    # Prefer the original artifact layout used by the training script.
+    if os.path.exists(os.path.join(legacy_path, "adapter_config.json")):
+        return legacy_path.rstrip("/")
+
+    # Fallback for artifacts produced by the sanitized path rule.
+    if os.path.exists(os.path.join(safe_path, "adapter_config.json")):
+        return safe_path.rstrip("/")
+
+    # Preserve the original training layout when neither exists yet.
+    return legacy_path.rstrip("/")
 
 
 def _model_kwargs(args) -> dict:
