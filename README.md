@@ -173,8 +173,6 @@ Common model IDs used by the scripts:
 - `Qwen/Qwen3-VL-8B-Instruct`: https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct
 - `Qwen/Qwen3-VL-4B-Instruct`: https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct
 - `llava-hf/llava-v1.6-vicuna-7b-hf`: https://huggingface.co/llava-hf/llava-v1.6-vicuna-7b-hf
-- `llava-hf/llava-1.5-7b-hf`: https://huggingface.co/llava-hf/llava-1.5-7b-hf
-- `google/gemma-3-12b-it`: https://huggingface.co/google/gemma-3-12b-it
 - `openai/clip-vit-base-patch32`: https://huggingface.co/openai/clip-vit-base-patch32
 
 Example local layout:
@@ -183,11 +181,7 @@ Example local layout:
 VLMs/
 |-- qwen3/
 |-- qwen3-4b/
-|-- Qwen2.5-VL-3B-Instruct/
-|-- Qwen2-VL-2B-Instruct/
 |-- LLAVA-1.6-V/
-|-- llava-1.5-7b-hf/
-|-- Gemma-12b/
 |-- CLIP/
 `-- llama3-instruct/
 ```
@@ -259,15 +253,6 @@ python AddExp/supp_revoke_unified.py \
   --supp_task gen
 ```
 
-Implemented experiments:
-
-- E1 service-level identity-path evaluation
-- E2 UCRA / scrub / MOBV ablation
-- E3 retained-identity attack evaluation
-- E4 MOBV-aware adaptive attack
-- E5 continuous unlearning cost and performance
-- E6 large-scale synthetic revocation overhead
-- E7 gate-space scrub sensitivity
 
 ## 9. DoRA and AdaLoRA ReVOKE-style variants
 
