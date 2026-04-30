@@ -1,6 +1,5 @@
 # ReVOKE and Baseline Experiment Package
 
-This package contains the cleaned code for ReVOKE, its attack/supplemental evaluations, DoRA/AdaLoRA variants, and baseline-method experiments. The cleanup keeps training, unlearning, attack, and evaluation logic unchanged. Filesystem paths are centralized in `config.json`; hyperparameters remain in the scripts to preserve the original experiment behavior.
 
 ## 1. Repository layout
 
