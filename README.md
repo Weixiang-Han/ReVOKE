@@ -163,7 +163,6 @@ CLEAR/
 `-- retain10+tofu
 ```
 
-CLEAR grouping metadata is read from `idx_clear/` for 5% forgetting and `idx_clear_10/` for 10% forgetting. These paths can be changed through `metadata_root`, `metadata.clear_group_dir`, and `metadata.clear_group_dir_alt` in `config.json`.
 
 ## 5. Models
 
