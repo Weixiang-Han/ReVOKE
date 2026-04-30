@@ -1,4 +1,4 @@
-# ReVOKE and Baseline Experiment Package
+# ReVOKE: Revocation-Based Unlearning by Design for Low-Rank-Adapted Vision-Language Model-as-a-Service
 
 
 ## 1. Repository layout
