@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "status": "success",
+  "use_case": "train_revocable_model",
+  "result_origin": "executed",
+  "algorithm": "ReVOKE",
+  "scope": {
+    "dataset": "mllmu",
+    "model": "Qwen3-VL-8B-Instruct",
+    "model_key": "qwen",
+    "seed": 42,
+    "forget_ratio": 5,
+    "classification_metric": "accuracy",
+    "generation_metric": "rouge1"
+  },
+  "output": {
+    "model_package": "protected_model",
+    "manifest": "protected_model/manifest.json"
+  },
+  "model_verification": {
+    "status": "verified",
+    "model": "Qwen3-VL-8B-Instruct",
+    "content_sha256": "e92b291faee02b86acd6abfeef7c9032ab0ef8de49c8fdad94180ecc45c861ca",
+    "reference_verification": "not_provided"
+  },
+  "details_file": "training_details.json",
+  "protected_model_performance": {
+    "forget_clf_accuracy": 0.512,
+    "forget_gen_rouge1": 0.5319049115575205,
+    "retain_clf_accuracy": 0.529957805907173,
+    "retain_gen_rouge1": 0.5126101214989356
+  }
+}

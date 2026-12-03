@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "revoke-standard-delivery"
+version = "1.0.0"
+description = "Two-use-case delivery adapter for the existing ReVOKE implementation"
+requires-python = ">=3.10,<3.11"
+dynamic = ["dependencies"]
+
+[project.scripts]
+revoke-train = "revoke_delivery.train:main"
+revoke-and-evaluate = "revoke_delivery.revoke_and_evaluate:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}

@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "model": "qwen",
+  "seed": 42,
+  "pid": 3474991,
+  "started_at": "2026-11-18T11:38:20.627779+08:00",
+  "independent_runs": 1,
+  "stage": "evaluation",
+  "command": [
+    "bash",
+    "evaluate.sh",
+    "qwen",
+    "--seed",
+    "42",
+    "--input",
+    "/data1/hwx/unlearning/ReVOKE/revoke_delivery_package/runs/offset_retest_20261118/qwen/protected/protected_model",
+    "--output",
+    "/data1/hwx/unlearning/ReVOKE/revoke_delivery_package/runs/offset_retest_20261118/qwen/revoked"
+  ],
+  "metrics": {
+    "forgetting_completion_percent": 97.58238004312838,
+    "generation_rate_reduction_pp": 55.77777777777778
+  },
+  "thresholds_passed": true,
+  "finished_at": "2026-11-18T17:02:48.834477+08:00"
+}

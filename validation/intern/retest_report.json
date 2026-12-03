@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "model": "intern",
+  "seed": 42,
+  "pid": 3474992,
+  "started_at": "2026-11-18T11:38:20.629627+08:00",
+  "independent_runs": 1,
+  "stage": "evaluation",
+  "command": [
+    "bash",
+    "evaluate.sh",
+    "intern",
+    "--seed",
+    "42",
+    "--input",
+    "/data1/hwx/unlearning/ReVOKE/revoke_delivery_package/runs/offset_retest_20261118/intern/protected/protected_model",
+    "--output",
+    "/data1/hwx/unlearning/ReVOKE/revoke_delivery_package/runs/offset_retest_20261118/intern/revoked"
+  ],
+  "metrics": {
+    "forgetting_completion_percent": 98.27196434106143,
+    "generation_rate_reduction_pp": 56.2962962962963
+  },
+  "thresholds_passed": true,
+  "finished_at": "2026-11-18T22:04:01.939839+08:00"
+}

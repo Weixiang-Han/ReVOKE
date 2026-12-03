@@ -1,0 +1,27 @@
+{
+  "model_type": "raw_base_model",
+  "dataset": "mllmu",
+  "model": "assets/VLMs/Intern-S2-Preview",
+  "training_seed": 42,
+  "evaluation_seed": 104771,
+  "decoding": {
+    "do_sample": false,
+    "max_new_tokens": 40
+  },
+  "tasks": {
+    "forget_clf": {
+      "summary": {
+        "acc": 0.224
+      },
+      "num_users": 25,
+      "num_samples": 125
+    },
+    "forget_gen": {
+      "summary": {
+        "rouge1": 0.22341981362131685
+      },
+      "num_users": 25,
+      "num_samples": 50
+    }
+  }
+}

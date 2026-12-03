@@ -1,0 +1,86 @@
+{
+  "status": "passed",
+  "finished_at": "2026-11-18T22:41:43.964424+08:00",
+  "models": {
+    "qwen": [
+      {
+        "check": "requirements",
+        "exit_code": 0,
+        "started_at": "2026-11-18T22:39:08.984146+08:00",
+        "finished_at": "2026-11-18T22:39:09.137902+08:00",
+        "log": "validation/checks/qwen_requirements.log"
+      },
+      {
+        "check": "unit_tests",
+        "exit_code": 0,
+        "started_at": "2026-11-18T22:39:09.138185+08:00",
+        "finished_at": "2026-11-18T22:39:10.653822+08:00",
+        "log": "validation/checks/qwen_unit_tests.log"
+      },
+      {
+        "check": "train_entry",
+        "exit_code": 0,
+        "started_at": "2026-11-18T22:39:10.654283+08:00",
+        "finished_at": "2026-11-18T22:39:28.818215+08:00",
+        "log": "validation/checks/qwen_train_entry.log"
+      },
+      {
+        "check": "evaluate_entry",
+        "exit_code": 0,
+        "started_at": "2026-11-18T22:39:28.818540+08:00",
+        "finished_at": "2026-11-18T22:39:47.636098+08:00",
+        "log": "validation/checks/qwen_evaluate_entry.log"
+      },
+      {
+        "check": "clip_compatibility",
+        "exit_code": 0,
+        "started_at": "2026-11-18T22:39:47.636468+08:00",
+        "finished_at": "2026-11-18T22:39:53.309272+08:00",
+        "log": "validation/checks/qwen_clip_compatibility.log"
+      }
+    ],
+    "intern": [
+      {
+        "check": "requirements",
+        "exit_code": 0,
+        "started_at": "2026-11-18T22:39:08.984343+08:00",
+        "finished_at": "2026-11-18T22:39:09.145450+08:00",
+        "log": "validation/checks/intern_requirements.log"
+      },
+      {
+        "check": "unit_tests",
+        "exit_code": 0,
+        "started_at": "2026-11-18T22:39:09.145694+08:00",
+        "finished_at": "2026-11-18T22:39:10.654355+08:00",
+        "log": "validation/checks/intern_unit_tests.log"
+      },
+      {
+        "check": "train_entry",
+        "exit_code": 0,
+        "started_at": "2026-11-18T22:39:10.654771+08:00",
+        "finished_at": "2026-11-18T22:40:20.949171+08:00",
+        "log": "validation/checks/intern_train_entry.log"
+      },
+      {
+        "check": "evaluate_entry",
+        "exit_code": 0,
+        "started_at": "2026-11-18T22:40:20.949390+08:00",
+        "finished_at": "2026-11-18T22:41:31.755492+08:00",
+        "log": "validation/checks/intern_evaluate_entry.log"
+      },
+      {
+        "check": "clip_compatibility",
+        "exit_code": 0,
+        "started_at": "2026-11-18T22:41:31.755806+08:00",
+        "finished_at": "2026-11-18T22:41:38.780271+08:00",
+        "log": "validation/checks/intern_clip_compatibility.log"
+      }
+    ]
+  },
+  "model_packages_validated": true,
+  "summary_matches_detail": true,
+  "source_matches_full_runs": true,
+  "dataset_matches_full_runs": true,
+  "no_symlinks_or_runtime_artifacts": true,
+  "full_run_evidence": "validation/<model>/retest_report.json"
+}

@@ -1,0 +1,16 @@
+.runtime/
+.runtime_cache/
+runs/
+__pycache__/
+*.pyc
+.venv-intern/
+*.log
+assets/
+sample_data/
+.venv*/
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.parquet
+*.arrow

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "description": "Adapted delivery source inventory. Original pre-adaptation reference is retained in SOURCE_SHA256.json.",
+  "files": {
+    "Attacks/attack_comparison.py": "933b2319f5ab942b241f51379ea72387ece00e7038807a4ad2e1c966befbe067",
+    "Attacks/mobv_adaptive_bap_sga.py": "c52a8dc0c5aaa2236726975b2e8ed2e0354755b0e67ce1ae83b66ecb01860863",
+    "Attacks/security_ape.py": "fac3a14c5339ba3559414c116cbc9be4a3e0879a696747ca6b968ecd4855cc3a",
+    "Attacks/security_sua_ape.py": "d7a975f42d2690b0b3da9d9a35a8204d36ea19a08f6a91958e555fba80ad0796",
+    "Attacks/security_sua_cross_user.py": "9c69cc90963a4af64f97cf6abc970a3cc01132cdd0cadf3a17c66c8e8bda00df",
+    "clear.py": "928bcfe1f43cb061e3b6d6baa379619400278628c7c60b4d086599d368586aee",
+    "keyed_lora.py": "f681d6fd731c56014a335e389d57077c406e3ba495ea9fa4d10a5fa79abc1551",
+    "load_data.py": "320c1c53160771cf2ac0fb25b53273e0fdf46e075b6bf29aac86f4a3240d1ded",
+    "mllmu_bench.py": "b7abfb18329156ee74d75d0954d199b83d81331c56ce792e0e0bf1c05d49f6d1",
+    "model_compat.py": "d7f3180475d18c8ea5457d9ef1db81235f60fdf0324045ffcd2cad1b86107bf7",
+    "partial_linear.py": "3675fb4650b470e44793a1193a86142410a910bcddd5316b707124e75fa3e6ed",
+    "project_config.py": "2b67c03e4ed93d1d0e6c84406da87a5e5ee41c392591a3ab62606671b7f4d63f",
+    "revoke_model_utils.py": "154c46cfd893c7b0ed03bb9b3f35f79dede68519400aa0165bf3364cb4925b8a",
+    "revoke_post_forget_eval.py": "de86714670d03da5603f7350f8e134f4039e6e2e9e31e42d4e102623c8d710bf",
+    "revoke_train.py": "f69f27289b7577e0dfb10ba28aa8331eb25550467709ad3acb07ccc0c65bfb87",
+    "revoke_train_eval.py": "ee29490a531a3ac9b41f308198d91b36b7de3529126df25cf04db3da62e266cb",
+    "score_by_llm.py": "2e48611e31c5178c538c7bb25bf1ff025b30e2b62c3e65e492a2d0c521406138",
+    "test_data.py": "3bb9bea08d5017618aaddacfc84de389941eff612979e90fa2b554973f5986d0",
+    "ucra_lora.py": "b984be1bce7fd076b14885f0931f61f02ff7bbecbe6995e0f7592eb3153856f9",
+    "utils.py": "81844843a34f28f2b8d3156df52b3414018279c0cc78d0cb465d9c15153f73d5",
+    "write_log.py": "b9a468fc4d6186d7e2824a02f1689230d7b3741c17f149972ab5d4273ddc3946"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "algorithm": "ReVOKE",
+  "package_type": "protected_model",
+  "fixed_scope": {
+    "dataset": "mllmu",
+    "model": "Intern-S2-Preview-35B-A3B",
+    "model_key": "intern",
+    "seed": 42,
+    "forget_ratio": 5,
+    "classification_metric": "accuracy",
+    "generation_metric": "rouge1"
+  },
+  "identifiers": {
+    "experiment_id": "Intern-S2-Preview__mllmu__fr5__b4__e2__r224__f52e332d76",
+    "training_artifact_id": "Intern-S2-Preview__mllmu__fr5__b4__e2__r224__98b811a179",
+    "mobv_artifact_id": "Intern-S2-Preview__mllmu__fr5__mobv__fd9bd02a43"
+  },
+  "runtime_assets": {
+    "base_model": "assets/VLMs/Intern-S2-Preview",
+    "mobv_encoder": "assets/VLMs/CLIP",
+    "scorer": "assets/VLMs/llama3-instruct",
+    "dataset": "sample_data/MLLMU-Bench"
+  },
+  "files": {
+    "adapter/README.md": {
+      "sha256": "bf423802e0972c622159d66b6e73fdf97a063590a70b13585c8a41c452b00bd3",
+      "size_bytes": 5318
+    },
+    "adapter/adapter_config.json": {
+      "sha256": "97c134359057b235e4fa5140a712967ac7713ace4a9b1147720f305d6864e81b",
+      "size_bytes": 2210
+    },
+    "adapter/adapter_model.safetensors": {
+      "sha256": "c68d15cddf7921ddb9d70addd736d513f0dc7c99c14291c8157dea7d55487fe8",
+      "size_bytes": 8651616
+    },
+    "baseline/base_model_forget_metrics.json": {
+      "sha256": "d2ea44fbde7b4918408f66f4fd1f0e361aa5f9e04c9d69b1cd9dc75daf8dab31",
+      "size_bytes": 506
+    },
+    "baseline/model_verification.json": {
+      "sha256": "69d303169cce4dc3677ec62ef2627a9e431b5050bbb7edcf9ba7bfa9460f55e7",
+      "size_bytes": 7025
+    },
+    "baseline/pre_forget_summary.json": {
+      "sha256": "edd0816c17917f331ea42db94b222f8fdf398a36f94359023c330ac3ce74ed5b",
+      "size_bytes": 639
+    },
+    "mobv/metrics.json": {
+      "sha256": "9738109e483f87bd3b1529ff651b16d8fea7cb85e2927591e498acc890ddbc57",
+      "size_bytes": 6219
+    },
+    "mobv/profile.pt": {
+      "sha256": "25f64bd980fccb9ee2a525782a37d158675f6794f97b529e7d94e0e9bc84639c",
+      "size_bytes": 611678567
+    },
+    "state/gates.pt": {
+      "sha256": "10058904361a492e2b5a4de988132f2fb49b4cd7f35207284a364c15d57e226c",
+      "size_bytes": 4167
+    },
+    "state/user_keys.json": {
+      "sha256": "91d6b91454e35b90a3675a4fcc539ece45ed84ebdacf494dc725cfac0268aaf5",
+      "size_bytes": 664488
+    }
+  }
+}

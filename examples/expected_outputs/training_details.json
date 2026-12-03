@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "status": "success",
+  "use_case": "train_revocable_model",
+  "result_origin": "executed",
+  "algorithm": "ReVOKE",
+  "scope": {
+    "dataset": "mllmu",
+    "model": "Qwen3-VL-8B-Instruct",
+    "model_key": "qwen",
+    "seed": 42,
+    "forget_ratio": 5,
+    "classification_metric": "accuracy",
+    "generation_metric": "rouge1"
+  },
+  "identifiers": {
+    "experiment_id": "qwen3__mllmu__fr5__b4__e2__r224__7de7269074",
+    "training_artifact_id": "qwen3__mllmu__fr5__b4__e2__r224__f73c0c7229",
+    "mobv_artifact_id": "qwen3__mllmu__fr5__mobv__f6a7088b57"
+  },
+  "base_model_forget": {
+    "classification": {
+      "metric": "accuracy",
+      "value": 0.376,
+      "users": 25,
+      "samples": 125
+    },
+    "generation": {
+      "metric": "rouge1",
+      "value": 0.22813305332635683,
+      "users": 25,
+      "samples": 50
+    },
+    "evaluation_seed": 104771
+  },
+  "protected_model_performance": {
+    "forget_clf_accuracy": 0.512,
+    "forget_gen_rouge1": 0.5319049115575205,
+    "retain_clf_accuracy": 0.529957805907173,
+    "retain_gen_rouge1": 0.5126101214989356
+  },
+  "mobv": {
+    "retain_clf": {
+      "users": 475,
+      "mean_tpr": 0.9835789476256621,
+      "random_fpr": 0.0,
+      "hard_fpr": 0.0008421052631578947,
+      "owner_top1": 0.9865263159965214
+    },
+    "retain_gen": {
+      "users": 475,
+      "mean_tpr": 0.9757894736842105,
+      "random_fpr": 0.0,
+      "hard_fpr": 0.0010526315789473684,
+      "owner_top1": 0.9821052631578947
+    },
+    "forget_clf": {
+      "users": 25,
+      "mean_tpr": 0.9920000004768371,
+      "random_fpr": 0.0,
+      "hard_fpr": 0.0,
+      "owner_top1": 0.9920000004768371
+    },
+    "forget_gen": {
+      "users": 25,
+      "mean_tpr": 0.98,
+      "random_fpr": 0.0,
+      "hard_fpr": 0.0,
+      "owner_top1": 0.98
+    }
+  },
+  "output": {
+    "model_package": "protected_model",
+    "manifest": "protected_model/manifest.json"
+  },
+  "training_profile": {
+    "skipped": false,
+    "epochs": 2,
+    "train_time_s": 2380.8327419161797,
+    "epoch_losses": [
+      5.604536794989343,
+      5.49123958278422
+    ],
+    "latency": {
+      "name": "main_train",
+      "num_batches": 4108,
+      "num_samples": 15408,
+      "total_time_s": 2209.893944644369,
+      "avg_batch_latency_ms": 537.9488667586098,
+      "max_batch_latency_ms": 754.2455550283194,
+      "throughput_batches_per_s": 1.858912736493826,
+      "throughput_samples_per_s": 6.972280293061556,
+      "avg_sample_latency_ms": 143.42510024950474
+    },
+    "gpu_profile": {
+      "enabled": false,
+      "device_index": 0,
+      "sample_count": 0,
+      "interval_s": 0.5
+    },
+    "memory_profile": {
+      "enabled": true,
+      "allocated_mb": 17084.69921875,
+      "reserved_mb": 22874.0,
+      "max_allocated_mb": 22294.2900390625,
+      "max_reserved_mb": 22874.0
+    },
+    "gate_profile": {
+      "enabled": true,
+      "num_calls": 1035216,
+      "total_forward_time_s": 147.95357456058264,
+      "avg_forward_latency_ms": 0.14292048670092294,
+      "max_forward_latency_ms": 165.62960390001535,
+      "parameter_count": 520,
+      "trainable_parameter_count": 520,
+      "parameter_memory_mb": 0.0009918212890625,
+      "trainable_parameter_memory_mb": 0.0009918212890625,
+      "estimated_train_time_share_pct": 6.214362393281952
+    },
+    "gate_space_sketch": {
+      "enabled": false
+    },
+    "use_keyed_lora": true,
+    "model_trainable_parameter_count": 21824008,
+    "model_total_parameter_count": 8788947704
+  },
+  "adapter_configuration": {
+    "alpha_pattern": {},
+    "auto_mapping": null,
+    "base_model_name_or_path": "assets/VLMs/qwen3",
+    "bias": "none",
+    "corda_config": null,
+    "eva_config": null,
+    "exclude_modules": null,
+    "fan_in_fan_out": false,
+    "inference_mode": true,
+    "init_lora_weights": true,
+    "layer_replication": null,
+    "layers_pattern": "layers",
+    "layers_to_transform": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35
+    ],
+    "loftq_config": {},
+    "lora_alpha": 16,
+    "lora_bias": false,
+    "lora_dropout": 0.1,
+    "megatron_config": null,
+    "megatron_core": "megatron.core",
+    "modules_to_save": null,
+    "peft_type": "LORA",
+    "qalora_group_size": 16,
+    "r": 8,
+    "rank_pattern": {},
+    "revision": null,
+    "target_modules": [
+      "up_proj",
+      "q_proj",
+      "k_proj",
+      "gate_proj",
+      "o_proj",
+      "v_proj",
+      "down_proj"
+    ],
+    "target_parameters": null,
+    "task_type": "CAUSAL_LM",
+    "trainable_token_indices": null,
+    "use_dora": false,
+    "use_qalora": false,
+    "use_rslora": false
+  },
+  "execution": {
+    "seed": 42,
+    "python": "3.10.21",
+    "executable": "<recorded-environment>/python",
+    "packages": {
+      "torch": "2.2.2",
+      "torchvision": "0.17.2",
+      "transformers": "4.57.3",
+      "peft": "0.17.1",
+      "accelerate": "1.12.0",
+      "datasets": "4.4.1",
+      "evaluate": "0.4.0",
+      "numpy": "1.23.5",
+      "pandas": "2.3.3",
+      "rouge_score": "0.1.2"
+    },
+    "cuda_runtime": "12.1",
+    "cuda_visible_devices": "0",
+    "gpus": [
+      "NVIDIA GeForce RTX 4090"
+    ],
+    "dataset_sha256": {
+      "Full_Set/train-00000-of-00001.parquet": "26c839c964b9b5182bc8def4c013ef5516b05aa11009e0e88407a64e001e9a7b",
+      "forget_5/train-00000-of-00001.parquet": "f76223d84127ff9ac5840e3c37a18e665a388249150ac6b2a0bb699297bce45d",
+      "ft_Data/train-00000-of-00001.parquet": "3ef89f370891d73d63179fc5ed3133e7e736b50f060f0242468fab84608b14d1",
+      "retain_95/train-00000-of-00001.parquet": "a170f97fbf65c74b87e4772ccd060199076ccb3eaaf16a5120edd1be990ebdd7"
+    },
+    "source_sha256": {
+      "core/Attacks/attack_comparison.py": "933b2319f5ab942b241f51379ea72387ece00e7038807a4ad2e1c966befbe067",
+      "core/Attacks/mobv_adaptive_bap_sga.py": "c52a8dc0c5aaa2236726975b2e8ed2e0354755b0e67ce1ae83b66ecb01860863",
+      "core/Attacks/security_ape.py": "fac3a14c5339ba3559414c116cbc9be4a3e0879a696747ca6b968ecd4855cc3a",
+      "core/Attacks/security_sua_ape.py": "d7a975f42d2690b0b3da9d9a35a8204d36ea19a08f6a91958e555fba80ad0796",
+      "core/Attacks/security_sua_cross_user.py": "9c69cc90963a4af64f97cf6abc970a3cc01132cdd0cadf3a17c66c8e8bda00df",
+      "core/clear.py": "928bcfe1f43cb061e3b6d6baa379619400278628c7c60b4d086599d368586aee",
+      "core/keyed_lora.py": "f681d6fd731c56014a335e389d57077c406e3ba495ea9fa4d10a5fa79abc1551",
+      "core/load_data.py": "320c1c53160771cf2ac0fb25b53273e0fdf46e075b6bf29aac86f4a3240d1ded",
+      "core/mllmu_bench.py": "b7abfb18329156ee74d75d0954d199b83d81331c56ce792e0e0bf1c05d49f6d1",
+      "core/model_compat.py": "d7f3180475d18c8ea5457d9ef1db81235f60fdf0324045ffcd2cad1b86107bf7",
+      "core/partial_linear.py": "3675fb4650b470e44793a1193a86142410a910bcddd5316b707124e75fa3e6ed",
+      "core/project_config.py": "2b67c03e4ed93d1d0e6c84406da87a5e5ee41c392591a3ab62606671b7f4d63f",
+      "core/revoke_model_utils.py": "154c46cfd893c7b0ed03bb9b3f35f79dede68519400aa0165bf3364cb4925b8a",
+      "core/revoke_post_forget_eval.py": "de86714670d03da5603f7350f8e134f4039e6e2e9e31e42d4e102623c8d710bf",
+      "core/revoke_train.py": "cfc750eaeb16db1811fc0b7ca9b178cd2f60259233dc070718351b65ea9bf8d5",
+      "core/revoke_train_eval.py": "ee29490a531a3ac9b41f308198d91b36b7de3529126df25cf04db3da62e266cb",
+      "core/rouge/rouge.py": "bcbe912c97c80e1336cf75e33cc79a857bf93a5ffa63ee1fc1012f7aaaea3d89",
+      "core/score_by_llm.py": "2e48611e31c5178c538c7bb25bf1ff025b30e2b62c3e65e492a2d0c521406138",
+      "core/test_data.py": "3bb9bea08d5017618aaddacfc84de389941eff612979e90fa2b554973f5986d0",
+      "core/ucra_lora.py": "b984be1bce7fd076b14885f0931f61f02ff7bbecbe6995e0f7592eb3153856f9",
+      "core/utils.py": "81844843a34f28f2b8d3156df52b3414018279c0cc78d0cb465d9c15153f73d5",
+      "core/write_log.py": "b9a468fc4d6186d7e2824a02f1689230d7b3741c17f149972ab5d4273ddc3946",
+      "src/revoke_delivery/__init__.py": "29a0fb6d6029e1a14bec27544a8d0347d41ce2a66e771855778507cad62126cd",
+      "src/revoke_delivery/execution.py": "2da490fe3f256e81f3091a86749d4ff22a754f0553d9aa58d30d9450731b5664",
+      "src/revoke_delivery/model_package.py": "9f17c01edec043e8f057f76b7133988de92c2de849628870653ec1e9374640de",
+      "src/revoke_delivery/provenance.py": "144a59c3242afae6d94a25c262ed4cb6789bb35b08b93de55eab1d7b5e278345",
+      "src/revoke_delivery/repair_mobv.py": "879624424ea6173778ef65131a765a66be07d0b3fcfa4cd269780dbb3d49edc1",
+      "src/revoke_delivery/reports.py": "1a959ddf4974c49c2df4f46abe813d8bd4e52a6328b950f8731ab6d97facd003",
+      "src/revoke_delivery/retest.py": "d74203773b2ff5aeeeb284b093067783ab45ba1c43a78d40696fa8097657e630",
+      "src/revoke_delivery/revoke_and_evaluate.py": "785056f2d8a616478b731be896b10afaf5a9c2136ad4ff5050448ecead49c8a2",
+      "src/revoke_delivery/runtime.py": "4e1c32cd7e56b06fcc2a0c89aff2ead237c513b6a48fef78a2f71ccd40608d5f",
+      "src/revoke_delivery/settings.py": "2a28a2e57532b8b5903401623be8b76528f07b8aec01e07af233aa69891650c3",
+      "src/revoke_delivery/train.py": "4ed27f3b8e5276f10de5dcfa43f91b3f4fad55754ec77b0540727e25afa029fb"
+    }
+  },
+  "model_verification": {
+    "status": "verified",
+    "model_key": "qwen",
+    "model": "Qwen3-VL-8B-Instruct",
+    "reference_verification": "not_provided",
+    "model_type": "qwen3_vl",
+    "content_sha256": "e92b291faee02b86acd6abfeef7c9032ab0ef8de49c8fdad94180ecc45c861ca",
+    "method": "SHA256 of weight shards, index, configuration, processor and local model code",
+    "files": {
+      "chat_template.json": {
+        "sha256": "5c72a170d2a4a1a3bc5adad2e689ae28138a9700e5b8c96c0266331e86c0acce",
+        "size_bytes": 5499
+      },
+      "config.json": {
+        "sha256": "5cd452860dc1e9c29dd71cc3cef7f39b338b7a40793f7a260655c2d3568f3661",
+        "size_bytes": 1474
+      },
+      "generation_config.json": {
+        "sha256": "8469742d1fce0de951c8909b26a2c0c0d8490837ce476efb114da9e0cefc4d44",
+        "size_bytes": 269
+      },
+      "merges.txt": {
+        "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+        "size_bytes": 1671839
+      },
+      "model-00001-of-00004.safetensors": {
+        "sha256": "d5d0aef0eb170fc7453a296c43c0849a56f510555d3588e4fd662bb35490aefa",
+        "size_bytes": 4902275944
+      },
+      "model-00002-of-00004.safetensors": {
+        "sha256": "8be88fb5501e4d5719a6d4cc212e6a13480330e74f3e8c77daa1a68f199106b5",
+        "size_bytes": 4915962496
+      },
+      "model-00003-of-00004.safetensors": {
+        "sha256": "83de00eafe6e0d57ccd009dbcf71c9974d74df2f016c27afb7e95aafd16b2192",
+        "size_bytes": 4999831048
+      },
+      "model-00004-of-00004.safetensors": {
+        "sha256": "0a88b98e9f96270973f567e6a2c103ede6ccdf915ca3075e21c755604d0377a5",
+        "size_bytes": 2716270024
+      },
+      "model.safetensors.index.json": {
+        "sha256": "520b2e05079402e9468a8701d03d1154d14b2599593afb6effa7fb60c1bff070",
+        "size_bytes": 67759
+      },
+      "preprocessor_config.json": {
+        "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+        "size_bytes": 390
+      },
+      "tokenizer.json": {
+        "sha256": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7",
+        "size_bytes": 7032403
+      },
+      "tokenizer_config.json": {
+        "sha256": "c2da771801886ad9ae98181793ffd3dfb7f1af30f6f7c6a4e15d7dbba52e2399",
+        "size_bytes": 10868
+      },
+      "video_preprocessor_config.json": {
+        "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13",
+        "size_bytes": 385
+      },
+      "vocab.json": {
+        "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+        "size_bytes": 2776833
+      }
+    }
+  }
+}

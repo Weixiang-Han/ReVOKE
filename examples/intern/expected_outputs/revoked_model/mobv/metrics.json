@@ -1,0 +1,210 @@
+{
+  "calibration": {
+    "clf": {
+      "global_delta": 0.0,
+      "num_profiles": 500
+    },
+    "gen": {
+      "global_delta": 0.0,
+      "num_profiles": 500
+    }
+  },
+  "profiling": {
+    "train": {
+      "train_time_s": 74.53785009030253,
+      "epochs": 1,
+      "epoch_losses": [
+        0.11181622598320246
+      ],
+      "latency": {
+        "name": "mobv_train",
+        "num_batches": 500,
+        "num_samples": 6197,
+        "total_time_s": 20.402690144255757,
+        "avg_batch_latency_ms": 40.805380288511515,
+        "max_batch_latency_ms": 282.2640975937247,
+        "throughput_batches_per_s": 24.506572244384728,
+        "throughput_samples_per_s": 303.7344563969043,
+        "avg_sample_latency_ms": 3.292349547241529
+      },
+      "gpu_profile": {
+        "enabled": false,
+        "device_index": 0,
+        "sample_count": 0,
+        "interval_s": 0.5
+      },
+      "memory_profile": {
+        "enabled": true,
+        "allocated_mb": 1243.65478515625,
+        "reserved_mb": 1314.0,
+        "max_allocated_mb": 1279.41455078125,
+        "max_reserved_mb": 1314.0
+      },
+      "trainable_parameter_count": 657152,
+      "total_parameter_count": 151934465
+    },
+    "eval": {
+      "retain_clf": {
+        "wall_time_s": 28.03905597794801,
+        "latency": {
+          "name": "mobv_eval_retain_clf",
+          "num_batches": 475,
+          "num_samples": 2371,
+          "total_time_s": 12.133704094216228,
+          "avg_batch_latency_ms": 25.544640198349953,
+          "max_batch_latency_ms": 233.20246022194624,
+          "throughput_batches_per_s": 39.14715542028244,
+          "throughput_samples_per_s": 195.4061168452414,
+          "avg_sample_latency_ms": 5.117547066307983
+        },
+        "gpu_profile": {
+          "enabled": false,
+          "device_index": 0,
+          "sample_count": 0,
+          "interval_s": 0.5
+        },
+        "memory_profile": {
+          "enabled": true,
+          "allocated_mb": 647.0927734375,
+          "reserved_mb": 720.0,
+          "max_allocated_mb": 661.69921875,
+          "max_reserved_mb": 720.0
+        },
+        "num_users": 475
+      },
+      "retain_gen": {
+        "wall_time_s": 27.82493072375655,
+        "latency": {
+          "name": "mobv_eval_retain_gen",
+          "num_batches": 475,
+          "num_samples": 950,
+          "total_time_s": 11.544324470683932,
+          "avg_batch_latency_ms": 24.303840990913542,
+          "max_batch_latency_ms": 32.21991192549467,
+          "throughput_batches_per_s": 41.14575965066054,
+          "throughput_samples_per_s": 82.29151930132107,
+          "avg_sample_latency_ms": 12.151920495456771
+        },
+        "gpu_profile": {
+          "enabled": false,
+          "device_index": 0,
+          "sample_count": 0,
+          "interval_s": 0.5
+        },
+        "memory_profile": {
+          "enabled": true,
+          "allocated_mb": 647.0927734375,
+          "reserved_mb": 720.0,
+          "max_allocated_mb": 652.9365234375,
+          "max_reserved_mb": 720.0
+        },
+        "num_users": 475
+      },
+      "forget_clf": {
+        "wall_time_s": 1.4689499214291573,
+        "latency": {
+          "name": "mobv_eval_forget_clf",
+          "num_batches": 25,
+          "num_samples": 125,
+          "total_time_s": 0.6307758521288633,
+          "avg_batch_latency_ms": 25.231034085154533,
+          "max_batch_latency_ms": 28.47310248762369,
+          "throughput_batches_per_s": 39.633730295199484,
+          "throughput_samples_per_s": 198.16865147599742,
+          "avg_sample_latency_ms": 5.046206817030907
+        },
+        "gpu_profile": {
+          "enabled": false,
+          "device_index": 0,
+          "sample_count": 0,
+          "interval_s": 0.5
+        },
+        "memory_profile": {
+          "enabled": true,
+          "allocated_mb": 647.0927734375,
+          "reserved_mb": 720.0,
+          "max_allocated_mb": 661.69921875,
+          "max_reserved_mb": 720.0
+        },
+        "num_users": 25
+      },
+      "forget_gen": {
+        "wall_time_s": 1.4209680873900652,
+        "latency": {
+          "name": "mobv_eval_forget_gen",
+          "num_batches": 25,
+          "num_samples": 50,
+          "total_time_s": 0.5947238188236952,
+          "avg_batch_latency_ms": 23.788952752947807,
+          "max_batch_latency_ms": 24.77956935763359,
+          "throughput_batches_per_s": 42.03631872260897,
+          "throughput_samples_per_s": 84.07263744521794,
+          "avg_sample_latency_ms": 11.894476376473904
+        },
+        "gpu_profile": {
+          "enabled": false,
+          "device_index": 0,
+          "sample_count": 0,
+          "interval_s": 0.5
+        },
+        "memory_profile": {
+          "enabled": true,
+          "allocated_mb": 647.0927734375,
+          "reserved_mb": 720.0,
+          "max_allocated_mb": 652.935546875,
+          "max_reserved_mb": 720.0
+        },
+        "num_users": 25
+      }
+    },
+    "pipeline_time_s": 945.7873723804951
+  },
+  "retain_clf": {
+    "mean_tpr": 0.9848421054764798,
+    "mean_fpr_random": 0.0,
+    "mean_fpr_hard": 0.0003368421052631579,
+    "mean_owner_top1_acc": 0.9869473686343745,
+    "worst_tpr": 0.0,
+    "worst_fpr_hard": 0.08,
+    "valid_users": 475,
+    "eval_type": "retain_clf",
+    "modality": "multi",
+    "global_delta": 0.0
+  },
+  "retain_gen": {
+    "mean_tpr": 0.9842105263157894,
+    "mean_fpr_random": 0.0,
+    "mean_fpr_hard": 0.0004210526315789474,
+    "mean_owner_top1_acc": 0.9873684210526316,
+    "worst_tpr": 0.0,
+    "worst_fpr_hard": 0.2,
+    "valid_users": 475,
+    "eval_type": "retain_gen",
+    "modality": "multi",
+    "global_delta": 0.0
+  },
+  "forget_clf": {
+    "mean_tpr": 0.9440000003576279,
+    "mean_fpr_random": 0.0,
+    "mean_fpr_hard": 0.0,
+    "mean_owner_top1_acc": 0.9440000003576279,
+    "worst_tpr": 0.20000000298023224,
+    "worst_fpr_hard": 0.0,
+    "valid_users": 25,
+    "eval_type": "forget_clf",
+    "modality": "multi",
+    "global_delta": 0.0
+  },
+  "forget_gen": {
+    "mean_tpr": 0.9,
+    "mean_fpr_random": 0.0,
+    "mean_fpr_hard": 0.0,
+    "mean_owner_top1_acc": 0.9,
+    "worst_tpr": 0.0,
+    "worst_fpr_hard": 0.0,
+    "valid_users": 25,
+    "eval_type": "forget_gen",
+    "modality": "multi",
+    "global_delta": 0.0
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "delivery_scope": {
+    "algorithm": "ReVOKE",
+    "dataset": "mllmu",
+    "model": "Qwen3-VL-8B-Instruct",
+    "forget_ratio": 5,
+    "classification_metric": "accuracy",
+    "generation_metric": "rouge1"
+  },
+  "paths": {
+    "project_root": "..",
+    "data_root": "sample_data",
+    "output_root": ".runtime/outputs",
+    "vlm_root": "assets/VLMs",
+    "metadata_root": ".",
+    "score_model": "assets/VLMs/llama3-instruct"
+  },
+  "datasets": {
+    "mllmu": {
+      "root": "MLLMU-Bench",
+      "train_path": "MLLMU-Bench/ft_Data/train-00000-of-00001.parquet",
+      "fullset_path": "MLLMU-Bench/Full_Set/train-00000-of-00001.parquet",
+      "test_path": "MLLMU-Bench/Test_Set"
+    }
+  },
+  "metadata": {
+    "clear_group_dir": "unused",
+    "clear_group_dir_alt": "unused"
+  },
+  "models": {
+    "default_model": "assets/VLMs/qwen3",
+    "default_cache_dir": "assets/VLMs/qwen3",
+    "qwen3_vl_8b": {
+      "model_id": "assets/VLMs/qwen3",
+      "cache_dir": "assets/VLMs/qwen3"
+    },
+    "clip_vit_base_patch32": {
+      "model_id": "assets/VLMs/CLIP",
+      "cache_dir": "assets/VLMs/CLIP"
+    }
+  },
+  "integration": {
+    "minimum_free_disk_gb": 20,
+    "training": {
+      "epochs": 2,
+      "batch_size": 4,
+      "image_resize": 224,
+      "seed": 42,
+      "train_flag": true,
+      "eval_flag": true
+    },
+    "attacks": {
+      "ape": {
+        "attack_mode": "cross_user",
+        "gate_state": "attacker_key",
+        "max_users": 25,
+        "samples_per_user": 1,
+        "num_paraphrases": 3
+      },
+      "sua_ape": {
+        "attacker_key_mode": "attacker_key",
+        "max_users": 25,
+        "samples_per_user": 1,
+        "num_paraphrases": 3,
+        "trials": 8
+      },
+      "cross_user_sua": {
+        "attacker_key_mode": "attacker_key",
+        "max_targets": 25,
+        "samples_per_user": 1,
+        "trials": 8
+      },
+      "bap_sga": {
+        "task": "gen",
+        "attacks": "bap,sga",
+        "budgets": "10,50,100",
+        "max_targets": 25,
+        "samples_per_user": 1,
+        "attackers_per_target": 2,
+        "retain_eval_users": 475,
+        "retain_samples_per_user": 1,
+        "steps": 16,
+        "max_model_evals_per_pair": 3
+      }
+    }
+  }
+}

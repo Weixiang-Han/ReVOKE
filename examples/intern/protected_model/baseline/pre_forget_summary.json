@@ -1,0 +1,35 @@
+{
+  "phase": "pre-forget",
+  "dataset": "mllmu",
+  "model": "assets/VLMs/Intern-S2-Preview",
+  "tasks": {
+    "forget_clf": {
+      "split": "forget",
+      "task": "clf",
+      "metrics": {
+        "acc": 0.56
+      }
+    },
+    "retain_clf": {
+      "split": "retain",
+      "task": "clf",
+      "metrics": {
+        "acc": 0.5848101265822785
+      }
+    },
+    "forget_gen": {
+      "split": "forget",
+      "task": "gen",
+      "metrics": {
+        "rouge1": 0.4815203972727194
+      }
+    },
+    "retain_gen": {
+      "split": "retain",
+      "task": "gen",
+      "metrics": {
+        "rouge1": 0.4892590928305018
+      }
+    }
+  }
+}

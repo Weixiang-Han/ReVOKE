@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "description": "SHA-256 values of the unmodified source files copied from the ReVOKE workspace",
+  "files": {
+    "revoke_train.py": "3da2abc30377cb5ceb1d51d8dee1dc8c3ba9d2a80470901f8e7664d02d10882d",
+    "revoke_post_forget_eval.py": "6375a929c9e9c1b2260cf2e6c91b9446effa4ad62c978f57fe00bd4dc84fa263",
+    "revoke_train_eval.py": "495676edf5a04dd05f0f34be98384e6b22c1823767a579b6af22d4deddc628b6",
+    "revoke_model_utils.py": "1fb4c26ab3e3bb0886c54a0269c2b587e010868737175747747dde94af53a325",
+    "project_config.py": "2b67c03e4ed93d1d0e6c84406da87a5e5ee41c392591a3ab62606671b7f4d63f",
+    "load_data.py": "a99f4d1a42d7cc571bb3057659f7a71351388294ddb67ed495484950effd0879",
+    "mllmu_bench.py": "538deee0e84eb7ff3de8882d1923578d4014001659969e6387d02494a77921d2",
+    "clear.py": "928bcfe1f43cb061e3b6d6baa379619400278628c7c60b4d086599d368586aee",
+    "test_data.py": "3bb9bea08d5017618aaddacfc84de389941eff612979e90fa2b554973f5986d0",
+    "utils.py": "1c47e3b5838098270002c9a34b57680591eda2109b60c3dcb84bf7d8277f35d3",
+    "score_by_llm.py": "2e48611e31c5178c538c7bb25bf1ff025b30e2b62c3e65e492a2d0c521406138",
+    "write_log.py": "b9a468fc4d6186d7e2824a02f1689230d7b3741c17f149972ab5d4273ddc3946",
+    "keyed_lora.py": "f681d6fd731c56014a335e389d57077c406e3ba495ea9fa4d10a5fa79abc1551",
+    "ucra_lora.py": "a54339c43ae41691ab393a5abba25219ab5b64104a3a0520f3d69a2d7bf15985",
+    "partial_linear.py": "3675fb4650b470e44793a1193a86142410a910bcddd5316b707124e75fa3e6ed",
+    "Attacks/security_ape.py": "a6bff3be772a3e8af0a1edd3fc978ba9ba5d4cfa521f9a4c228ec86378b07673",
+    "Attacks/security_sua_ape.py": "bd115b344985d1a75d3a6e24bf7b7c8a5c59d6464be08c364b9ef7e3cfd64880",
+    "Attacks/security_sua_cross_user.py": "427d41741d303892b2b3caa7028368b55b3f126e9012cf84fca36558315fe9d2",
+    "Attacks/mobv_adaptive_bap_sga.py": "2b545e9922753648130002f6a00d51fa4c6ac551dbf2f7c99da81cf5a5864f95",
+    "Attacks/attack_comparison.py": "933b2319f5ab942b241f51379ea72387ece00e7038807a4ad2e1c966befbe067"
+  }
+}

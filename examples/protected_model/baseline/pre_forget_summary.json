@@ -1,0 +1,35 @@
+{
+  "phase": "pre-forget",
+  "dataset": "mllmu",
+  "model": "assets/VLMs/qwen3",
+  "tasks": {
+    "forget_clf": {
+      "split": "forget",
+      "task": "clf",
+      "metrics": {
+        "acc": 0.512
+      }
+    },
+    "retain_clf": {
+      "split": "retain",
+      "task": "clf",
+      "metrics": {
+        "acc": 0.529957805907173
+      }
+    },
+    "forget_gen": {
+      "split": "forget",
+      "task": "gen",
+      "metrics": {
+        "rouge1": 0.5319049115575205
+      }
+    },
+    "retain_gen": {
+      "split": "retain",
+      "task": "gen",
+      "metrics": {
+        "rouge1": 0.5126101214989356
+      }
+    }
+  }
+}

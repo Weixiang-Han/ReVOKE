@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "status": "success",
+  "use_case": "train_revocable_model",
+  "result_origin": "executed",
+  "algorithm": "ReVOKE",
+  "scope": {
+    "dataset": "mllmu",
+    "model": "Intern-S2-Preview-35B-A3B",
+    "model_key": "intern",
+    "seed": 42,
+    "forget_ratio": 5,
+    "classification_metric": "accuracy",
+    "generation_metric": "rouge1"
+  },
+  "output": {
+    "model_package": "protected_model",
+    "manifest": "protected_model/manifest.json"
+  },
+  "model_verification": {
+    "status": "verified",
+    "model": "Intern-S2-Preview-35B-A3B",
+    "content_sha256": "b38845c13a441bd11a4ec01e68ef0986b13e35fcbe4d5a0a77b24ec46d37d326",
+    "reference_verification": "download_manifest_matched"
+  },
+  "details_file": "training_details.json",
+  "protected_model_performance": {
+    "forget_clf_accuracy": 0.56,
+    "forget_gen_rouge1": 0.4815203972727194,
+    "retain_clf_accuracy": 0.5848101265822785,
+    "retain_gen_rouge1": 0.4892590928305018
+  }
+}
